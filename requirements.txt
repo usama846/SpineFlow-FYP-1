@@ -1,0 +1,11 @@
+# Tested with Python 3.11 (mediapipe 0.10.14 has no stable wheels / working
+# `mp.solutions` on Python 3.13 -- use 3.11).
+streamlit
+torch
+torchvision
+scikit-learn
+pillow
+numpy
+pandas
+opencv-python
+mediapipe==0.10.14
