@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+.venv/
+venv311/
+env/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model weights (attach to a GitHub Release instead)
+*.pth
+*.pt
+
+# Datasets and generated data (not redistributed)
+data/
+data_augmented/
+raw_data/
+raw_split/
+external_test/
+gatekeeper_raw/
+gatekeeper_split/
+external_xrays/
+
+# Generated outputs
+annotated_output.mp4
+session_report.json
+spineflow_session_report.json
+*.mp4
+*.mov
+
+# Secrets / OS / editor
+.streamlit/secrets.toml
+kaggle.json
+.DS_Store
+Thumbs.db
+.vscode/
